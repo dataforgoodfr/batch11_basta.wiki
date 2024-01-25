@@ -1,4 +1,4 @@
-# Welcome to the batch11_basta wiki!
+## Welcome to the batch11_basta wiki!
 
 This wiki was made in order to make easier for you to understand or contribute to this project.
 It contains a documentation for end users (moderators) and for developpers.
