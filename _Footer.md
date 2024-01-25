@@ -1,2 +1,2 @@
 This project is the work of a french team called ["Bien Entendu.e.s" (previously known as "Basta")](https://dataforgood.fr/projects/basta) that fight against sexist and sexual violence in the higher education.
-Our project was founded in 2023 and supported by the french organization [Data4Good](https://dataforgood.fr/) that aims to unite digital workers around issues of common interest such as the environment or social causes.
+Our project was founded in 2023 and supported by the french organization [Data4Good](https://dataforgood.fr/) that aims to unite digital workers around issues of common interest such as the environment or social causes. If you want to reach us, please send an email at baraugustin26@gmail.com.
